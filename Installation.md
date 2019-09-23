@@ -1,2 +1,2 @@
-Teensy config here
-Raspberry config here
+Teensy config here.  
+Raspberry config here.  
