@@ -20,3 +20,12 @@ If that’s a fresh installation, we need to initialize the database cluster:
 We’ll use the psql command line utility to connect to the database that we’ve just created: 
 
      psql postgis_oceanSensors
+
+### Config Postgres SQL Access
+into postgrsql.conf
+
+     listen_addresses = '*'
+
+into pg_hba.conf
+
+     host all all 0.0.0.0/0 md5
